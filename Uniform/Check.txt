@@ -1,0 +1,8 @@
+p=3, symmetric, 6 laws, 15 paired matrices
+p=5, symmetric, 35 laws, 595 paired matrices
+p=7, symmetric, 62 laws, 1891 paired matrices
+p=11, symmetric, 182 laws, 16471 paired matrices
+p=13, symmetric, 387 laws, 74691 paired matrices
+p=7, asymmetric, finite bound 70, 84 greedy laws, 3486 paired matrices, 504 blocking incidences
+p=11, asymmetric, finite bound 208, 255 greedy laws, 32385 paired matrices, 1980 blocking incidences
+p=19, asymmetric, finite bound 738, 885 greedy laws, individual matrices only, 10260 blocking incidences

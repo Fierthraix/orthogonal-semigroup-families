@@ -1,0 +1,55 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checking Orth
+Checking Polar
+Checking Radii
+Checking Select
+Checking Count
+Checking Two
+Checking OrthCube
+Checking OrthCost
+Checking OrthUpper
+Checking OrthCubeUpper
+Checking OrthTight
+Checking OrthPrime
+Checking OrthExtremal
+Checking OrthRect
+Checking OrthPQ
+Checking OrthCharts
+Checking OrthProfile
+Checking OrthTrace
+Checking OrthDiv
+Checking OrthFourth
+Checking Uniform
+Checking Blocking
+Checking DenseKernel
+Checking DenseFourth
+'Orth.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Fourth.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Fourth.budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.fourth_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Dense.large_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Dense.restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Dense.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Polar.Frame.assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Polar.Frame.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Polar.Frame.aligned' depends on axioms: [propext, Quot.sound]
+'Orth.Polar.Frame.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Radii.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Radii.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Radii.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Radii.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Radii.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Radii.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Radii.circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Radii.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Radii.choose_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Radii.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.uniform_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.uniform_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.uniform_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.problem15_7_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.problem15_7_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Blocking.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Blocking.select_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Blocking.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 29 declarations.

@@ -148,3 +148,7 @@ The compiler was Lean 4.36.0 (commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`)
 
 ### Portable setup
 Install Lean using the pinned lean-toolchain. A Lake package and pinned manifest are included for dependency setup; a fresh network installation was not tested. Run lake build and lake env lean Audit.lean, or pass preinstalled dependency paths to the verification script as described above. The verification script needs POOL_ROOT pointing to the pinned shared installation, or both ALGEBRA_LEAN_BIN and ALGEBRA_LEAN_PATH.
+
+## Prime fourth powers: uniform results
+
+See [Uniform/README.md](Uniform/README.md) for checked bounds on every odd prime fourth power, exact equality-profile requirements for primes at least 17, and the separately labelled written asymptotic argument for primes congruent to 3 modulo 4. The earlier exact results remain unchanged. The new subdirectory is a standalone checksum-verified proof packet with its own verification entry point; shared proof modules are unchanged copies.
