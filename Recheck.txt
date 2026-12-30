@@ -1,0 +1,82 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+57 split determinants by residue: [0, 15, 7, 14, 21]
+1596 paired determinants by residue: [0, 344, 408, 492, 352]
+All 57 matrix triples P²=P, Q²=Q, PQ=QP and 1596 inverse identities hold.
+Order 625 regenerated matrices match.
+120 split determinants by residue: [0, 21, 20, 20, 19, 19, 21]
+7140 paired determinants by residue: [0, 1365, 1332, 1043, 1363, 1011, 1026]
+All 120 matrix triples P²=P, Q²=Q, PQ=QP and 699 base inverse identities plus 114 transport identities hold.
+Order 2401 regenerated matrices match.
+Checking Orth
+Checking OrthCube
+Checking OrthCost
+Checking OrthUpper
+Checking OrthCubeUpper
+Checking OrthTight
+Checking OrthPrime
+Checking OrthExtremal
+Checking OrthRect
+Checking OrthPQ
+Checking OrthCharts
+Checking OrthProfile
+Checking OrthTrace
+Checking OrthDiv
+Checking OrthFourth
+Checking Data625
+Checking Block625
+Checking Inverses625
+Checking Maximum625
+Checking Rees
+Checking OrthTriple
+Checking OrthGeneral
+Checking OrthAtlas
+Checking Profile625
+Checking Data2401
+Checking Block2401
+Checking Inverses2401
+Checking Maximum2401
+Checking Profile2401
+Checking SetMaximum
+'Orth.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.row_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Fourth.base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Fourth.budgets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.fourth_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.chart_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Five.projection' depends on axioms: [propext]
+'Orth.Five.checked' depends on axioms: [propext, Quot.sound]
+'Orth.Five.identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Five.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Five.assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Five.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Five.fiftyseven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Five.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.order625_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.order625_constraints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.order625_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.order625_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Seven.projection' depends on axioms: [propext]
+'Orth.Seven.invertible' depends on axioms: [propext]
+'Orth.Seven.intertwine' depends on axioms: [propext, Quot.sound]
+'Orth.Seven.checked' depends on axioms: [propext]
+'Orth.Seven.identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Seven.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Seven.assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Seven.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Seven.R_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Seven.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Seven.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Seven.one_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Seven.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.order2401_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.order2401_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.order2401_extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.order2401_type_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.order2401_global_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.order2401_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.sizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.problem15_7_625' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.problem15_7_2401' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 42 declarations.

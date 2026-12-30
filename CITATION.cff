@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: 'Cite the AI-assisted formalization and the source question; no priority claim is made.'
+title: 'Orthogonal associative operations at orders 625 and 2401'
+authors:
+  - name: Fierthraix
+license: Apache-2.0
+repository-code: 'https://github.com/Fierthraix/orthogonal-semigroup-families'
