@@ -152,3 +152,13 @@ Install Lean using the pinned lean-toolchain. A Lake package and pinned manifest
 ## Prime fourth powers: uniform results
 
 See [Uniform/README.md](Uniform/README.md) for checked bounds on every odd prime fourth power, exact equality-profile requirements for primes at least 17, and the separately labelled written asymptotic argument for primes congruent to 3 modulo 4. The earlier exact results remain unchanged. The new subdirectory is a standalone checksum-verified proof packet with its own verification entry point; shared proof modules are unchanged copies.
+
+## All-prime asymptotics and exact sixth powers
+
+Two additional independently checked Lean snapshots strengthen the fourth-power work and include a new exact family:
+
+- [Limit](Limit/README.md): M(p^4)/p^2 tends to 3 as p tends to infinity through all primes, including a fully formal asymmetric construction for p = 3 mod 4. The finite lower bound for p >= 7 in that residue class is 3p^2 - 6p log p - 9p. The general exact fourth-power maximum remains open.
+- [Sixth](Sixth/README.md): M(p^6) = p^4 + p^2 + 1 for every prime p, together with explicit coordinate criteria for all labelled extremizers. This is not a classification up to isomorphism.
+
+The snapshots contain overlapping dependencies and are independently reproducible; see their separate checksums and replay logs. No historical priority is claimed.
+

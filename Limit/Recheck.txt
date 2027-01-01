@@ -1,0 +1,85 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checking Orth
+Checking OrthCube
+Checking OrthCost
+Checking OrthUpper
+Checking OrthCubeUpper
+Checking OrthTight
+Checking OrthPrime
+Checking OrthExtremal
+Checking OrthRect
+Checking OrthPQ
+Checking OrthCharts
+Checking OrthProfile
+Checking OrthTrace
+Checking OrthDiv
+Checking OrthFourth
+Checking Blocking
+Checking RowFrame
+Checking MatBase
+Checking Pencil
+Checking Forms
+Checking Rays
+Checking SelectPairs
+Checking FillPairs
+Checking Incidence
+Checking Polar
+Checking Radii
+Checking Select
+Checking Count
+Checking Two
+Checking Uniform
+Checking Assembly
+Checking AsyLimit
+Checking AsymParameters
+Checking AsymMatrixData
+Checking AsymHeavy
+Checking Cycle
+Checking AsymSync
+Checking Chosen
+Checking Average
+Checking Leading
+'Orth.fourth_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.problem15_7_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Blocking.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Blocking.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.AsymParameters.exists_parameter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.TripleMatrix.exists_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.exists_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.D_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.base_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.T_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.T_skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.crosses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.direct_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.reverse_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.Frame.assoc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.Frame.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.Frame.mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.assemble' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.export_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.T_as_D_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.T_base_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.heavy_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.cycle_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.no_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.chosen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.average_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.average_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.maximum_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.maximum_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.maximum_lower_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.prime_filter_neBot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.maximum_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.pair_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.fixed_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Asy.problem15_7_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 43 declarations.

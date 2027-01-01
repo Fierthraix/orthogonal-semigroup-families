@@ -1,0 +1,53 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checking Orth
+Checking OrthCube
+Checking SixLower
+Checking OrthCost
+Checking OrthUpper
+Checking OrthCubeUpper
+Checking OrthTight
+Checking OrthPrime
+Checking OrthExtremal
+Checking OrthRect
+Checking OrthPQ
+Checking OrthCharts
+Checking OrthProfile
+Checking OrthTrace
+Checking OrthDiv
+Checking OrthFourth
+Checking SixCost
+Checking SixBudget
+Checking SixGroup
+Checking SixBounds
+Checking SixExact
+Checking SixCov
+Checking SixClass
+'Orth.Cubic.cubic_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.describe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Described.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.chart_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.lower_field' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.cubic_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.weighted_small' depends on axioms: [propext, Quot.sound]
+'Orth.Six.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.Budget.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.Budget.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.Budget.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.Budget.profiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.collision_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.problem15_7_sixth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.Cov.action' depends on axioms: [propext, Quot.sound]
+'Orth.Six.Cov.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.Cov.covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.centers_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.describe_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Orth.Six.explicit_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 28 declarations.

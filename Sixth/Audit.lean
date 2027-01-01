@@ -1,0 +1,30 @@
+import SixClass
+
+#print axioms Orth.Cubic.cubic_family
+#print axioms Orth.common
+#print axioms Orth.describe
+#print axioms Orth.Described.family
+#print axioms Orth.chart_test
+#print axioms Orth.Six.lower_field
+#print axioms Orth.Six.lower
+#print axioms Orth.Six.cubic_average
+#print axioms Orth.Six.weighted
+#print axioms Orth.Six.weighted_small
+#print axioms Orth.Six.ordinary
+#print axioms Orth.Six.Budget.total
+#print axioms Orth.Six.Budget.upper
+#print axioms Orth.Six.Budget.saturated
+#print axioms Orth.Six.Budget.profiles
+#print axioms Orth.Six.collision_C
+#print axioms Orth.Six.aggregate
+#print axioms Orth.Six.bounds
+#print axioms Orth.Six.upper
+#print axioms Orth.Six.problem15_7_sixth
+#print axioms Orth.Six.Cov.action
+#print axioms Orth.Six.Cov.fixed
+#print axioms Orth.Six.Cov.covariance
+#print axioms Orth.Six.centers_full
+#print axioms Orth.Six.describe_all
+#print axioms Orth.Six.profile
+#print axioms Orth.Six.classification
+#print axioms Orth.Six.explicit_classification

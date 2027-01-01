@@ -1,0 +1,3 @@
+21 tables at order 64, 5505024 associativity checks, 210 pairs with full image
+All translation fiber and commuting counts are four at each point
+Weighted inequality and its five tight profiles for all primes below 100
